@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Prediction Result</h1>
+
+        <p>Income : {{ income }}</p>
+        <p>Credit Score : {{ credit_score }}</p>
+
+        {% if prediction == 1 %}
+            <h2 style = "color: green;">Loan Likely APPROVED</h2>
+        {% else %}
+            <h2 style="color: darkred">Loan Likely DECLINED</h2>
+        {% endif %}
+        
+        <p>Approval Probability: {{ (probability * 100) | round(2) }} %</p>
+    
+</body>
+</html>
